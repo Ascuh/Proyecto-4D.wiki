@@ -1,1 +1,1 @@
-### AA
+El game loop es bastante simple, pero lineal. El jugador entra a un área, generalmente a través de una cinemática, en la cual hay un monstruo que posee una habilidad específica. El jugador debe evitar este monstruo de ciertas maneras, estas dependiendo de el monstruo al que se esté enfrentando. Una vez el jugador escapa del monstruo, entra en otro área, y se repite el proceso hasta el final.
