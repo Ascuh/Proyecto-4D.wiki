@@ -1,6 +1,7 @@
 ### 1. [CONCEPTO](https://github.com/Ascuh/Proyecto-4D/wiki/CONCEPTO)
 
 ### 2. [DESIGN PILLARS](https://github.com/Ascuh/Proyecto-4D/wiki/DESIGN-PILLARS)
+ohadjhfdhjldljsdljsf
 
 ### 3. [GAME LOOP](https://github.com/Ascuh/Proyecto-4D/wiki/GAME-LOOP)
 
