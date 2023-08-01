@@ -1,7 +1,5 @@
 ### 1. [CONCEPTO](https://github.com/Ascuh/Proyecto-4D/wiki/CONCEPTO)
 
-yo creo que a simon le gusta enormemente el pene atravesado en la cola
-
 ### 2. [DESIGN PILLARS](https://github.com/Ascuh/Proyecto-4D/wiki/DESIGN-PILLARS)
 
 ### 3. [GAME LOOP](https://github.com/Ascuh/Proyecto-4D/wiki/GAME-LOOP)
