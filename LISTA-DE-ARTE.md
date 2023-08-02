@@ -1,7 +1,9 @@
 ### la lista
 
 Monstruo que huele → animaciones (caminar, atacar, daño)
+
 Monstruo que escucha → animaciones (caminar, atacar, daño)
+
 Monstruo que ve → animaciones (caminar, atacar, daño)
 Modelo jugador → animación final
 Linterna
