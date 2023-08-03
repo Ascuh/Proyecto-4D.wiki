@@ -18,6 +18,12 @@ objetos de la casa (vasos, platos, jarrones, etc.) que pueden ser agarrados por 
 
 ### Sistemas
 
-El jugador tiene 2 vidas por partida porque la primera vez que te agarra un monstruo, el jugador escapa gastando su unica bala pero si te agarran por segunda vez, el jugador moriria. 
+Sistema de vida: El jugador tiene 2 vidas por partida porque la primera vez que te agarra un monstruo, el jugador escapa gastando su unica bala pero si te agarran por segunda vez, el jugador moriria. 
+
+Sistema de IA:
+
+Sistema de sonidos: habrá sonidos de la gran mayoria de cosas como pasos, ambiente, tirar objetos, prender linterna, los monstruos, abrir puertas, las animaciones, etc.
 
 ### UI / HUD
+
+estaria el menu de inicio y el menu de pausa. Dentro del juego, no habría ninguna interfaz.
