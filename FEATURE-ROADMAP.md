@@ -1,7 +1,7 @@
 # PROGRAMACIÓN
 
 ### Prender y Apagar Linterna
-(4 Horas)
+(2 Horas)
 
 ### Movimiento
 (2 horas)
