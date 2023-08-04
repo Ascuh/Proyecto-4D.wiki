@@ -48,16 +48,16 @@
 ## SANTI
 
 ### Monstruo que huele → animaciones (caminar, atacar, daño)
-(12 Horas)
+(6 Horas)
 
 ### Monstruo que escucha → animaciones (caminar, atacar, daño)
-(12 Horas)
+(6 Horas)
 
 ### Monstruo que ve → animaciones (caminar, atacar, daño)
-(12 Horas)
+(6 Horas)
 
 ### Modelo jugador → animación final
-(12 Horas)
+(6 Horas)
 
 ### Linterna
 (1 Horas)
@@ -65,67 +65,67 @@
 ## SIMÓN
 
 ### Arma
-( Horas)
+(2 Horas)
 
 ### Baño al aire libre
-( Horas)
+(Hecho)
 
 ### Casa final
-( Horas)
+(6 horas)
 
 ### Cueva
-( Horas)
+(3 Horas)
 
 ### Árboles (3 pinos y 2 árboles de otros tipos)
-( Horas)
+(En progreso / 3 horas para lo que queda)
 
 ### Rocas (3)
-( Horas)
+(Hecho)
 
 ### Fogata
-( Horas)
+(3 Horas)
 
 ### Flecha / Cartel
-( Horas)
+(1 Hora)
 
 ### Casita del Guía
-( Horas)
+(3 Horas)
 
 ### Lámpara
-( Horas)
+(1 Hora)
 
 ### Auto
-( Horas)
+(5 Horas)
 
 ### Arbusto
-( Horas)
+(1 Horas)
 
 ### Casa grande
-( Horas)
+(3 Horas)
 
 ### Mesa
-( Horas)
+(1 Hora)
 
 ### Sillas
-( Horas)
+(1 Hora)
 
 ### Vasos
-( Horas)
+(1 Hora)
 
 ### Jarrón
-( Horas)
+(1 Hora)
 
 ### Platos
-( Horas)
+(1 Hora)
 
 ### Armarios
-( Horas)
+(1 Hora)
 
 ### Espejo
-( Horas)
+(1 Hora)
 
 ### Lavabo
-( Horas)
+(1 Hora)
 
 ### Horno
-( Horas)
+(1 Hora)
