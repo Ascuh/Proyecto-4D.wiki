@@ -1,16 +1,16 @@
 # PROGRAMACIÓN
 
 ### Prender y Apagar Linterna
-( Horas)
+(4 Horas)
 
 ### Movimiento
-(Hecho)
+(2 horas)
 
-### Abrir y Cerrar Puertas
-( Horas)
+### Abrir y Cerrar Puertas con llave
+(6 Horas)
 
 ### Agarrar y tirar objetos
-( Horas)
+(12 Horas)
 
 ### IA 1er Monstruo
 (Hecho)
@@ -24,29 +24,32 @@
 ### Sistema de Vidas
 (3 Horas)
 
+### Lluvia
+(3 horas)
+
 ### Sonidos
-( Horas)
+(8 Horas)
 
 ### Menus
-( Horas)
+(4 Horas)
 
 
 # ARTE
 
 ### Monstruo que huele → animaciones (caminar, atacar, daño)
-( Horas)
+(12 Horas)
 
 ### Monstruo que escucha → animaciones (caminar, atacar, daño)
-( Horas)
+(12 Horas)
 
 ### Monstruo que ve → animaciones (caminar, atacar, daño)
-( Horas)
+(12 Horas)
 
 ### Modelo jugador → animación final
-( Horas)
+(12 Horas)
 
 ### Linterna
-( Horas)
+(1 Horas)
 
 ### Arma
 ( Horas)
