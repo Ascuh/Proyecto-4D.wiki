@@ -8,9 +8,6 @@
 ### Prender y Apagar Linterna
 (2 Horas)
 
-### Movimiento
-(2 horas)
-
 ### Abrir y Cerrar Puertas con llave
 (6 Horas)
 
@@ -39,13 +36,16 @@
 ### Sonidos
 (8 Horas)
 
-### Menus
+### Menús
 (4 Horas)
 
 
 # ARTE
 
 ## SANTI
+
+### Linterna
+(Hecha)
 
 ### Monstruo que huele → animaciones (caminar, atacar, daño)
 (6 Horas)
@@ -58,9 +58,6 @@
 
 ### Modelo jugador → animación final
 (6 Horas)
-
-### Linterna
-(1 Horas)
 
 ## SIMÓN
 
