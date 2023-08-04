@@ -1,6 +1,6 @@
 # PROGRAMACIÓN
 
-### Linterna
+### Prender y Apagar Linterna
 ( Horas)
 
 ### Movimiento
