@@ -1,5 +1,10 @@
 # PROGRAMACIÓN
 
+## AGUSTÍN
+
+### Movimiento
+(2 horas)
+
 ### Prender y Apagar Linterna
 (2 Horas)
 
@@ -11,6 +16,11 @@
 
 ### Agarrar y tirar objetos
 (12 Horas)
+
+### Lluvia
+(3 horas)
+
+## JEREMÍAS
 
 ### IA 1er Monstruo
 (Hecho)
@@ -24,8 +34,7 @@
 ### Sistema de Vidas
 (3 Horas)
 
-### Lluvia
-(3 horas)
+## JUNTOS
 
 ### Sonidos
 (8 Horas)
@@ -35,6 +44,8 @@
 
 
 # ARTE
+
+## SANTI
 
 ### Monstruo que huele → animaciones (caminar, atacar, daño)
 (12 Horas)
@@ -50,6 +61,8 @@
 
 ### Linterna
 (1 Horas)
+
+## SIMÓN
 
 ### Arma
 ( Horas)
