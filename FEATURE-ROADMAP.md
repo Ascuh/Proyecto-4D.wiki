@@ -1,115 +1,115 @@
-### PROGRAMACIÓN
+# PROGRAMACIÓN
 
-# Linterna
+### Linterna
 ( Horas)
 
-# Movimiento
+### Movimiento
 (Hecho)
 
-# Abrir y Cerrar Puertas
+### Abrir y Cerrar Puertas
 ( Horas)
 
-# Agarrar y tirar objetos
+### Agarrar y tirar objetos
 ( Horas)
 
-# IA 1er Monstruo
+### IA 1er Monstruo
 (Hecho)
 
-# IA 2do Monstruo
+### IA 2do Monstruo
 (9 Horas)
 
-# IA 3er Monstruo
+### IA 3er Monstruo
 (9 Horas)
 
-# Sistema de Vidas
+### Sistema de Vidas
 (3 Horas)
 
-# Sonidos
+### Sonidos
 ( Horas)
 
-# Menus
+### Menus
 ( Horas)
 
 
-### ARTE
+# ARTE
 
-Monstruo que huele → animaciones (caminar, atacar, daño)
+### Monstruo que huele → animaciones (caminar, atacar, daño)
 ( Horas)
 
-Monstruo que escucha → animaciones (caminar, atacar, daño)
+### Monstruo que escucha → animaciones (caminar, atacar, daño)
 ( Horas)
 
-Monstruo que ve → animaciones (caminar, atacar, daño)
+### Monstruo que ve → animaciones (caminar, atacar, daño)
 ( Horas)
 
-Modelo jugador → animación final
+### Modelo jugador → animación final
 ( Horas)
 
-Linterna
+### Linterna
 ( Horas)
 
-Arma
+### Arma
 ( Horas)
 
-Baño al aire libre
+### Baño al aire libre
 ( Horas)
 
-Casa final
+### Casa final
 ( Horas)
 
-Cueva
+### Cueva
 ( Horas)
 
-Árboles (3 pinos y 2 árboles de otros tipos)
+### Árboles (3 pinos y 2 árboles de otros tipos)
 ( Horas)
 
-Rocas (3)
+### Rocas (3)
 ( Horas)
 
-Fogata
+### Fogata
 ( Horas)
 
-Flecha / Cartel
+### Flecha / Cartel
 ( Horas)
 
-Casita del Guía
+### Casita del Guía
 ( Horas)
 
-Lámpara
+### Lámpara
 ( Horas)
 
-Auto
+### Auto
 ( Horas)
 
-Arbusto
+### Arbusto
 ( Horas)
 
-Casa grande
+### Casa grande
 ( Horas)
 
-Mesa
+### Mesa
 ( Horas)
 
-Sillas
+### Sillas
 ( Horas)
 
-Vasos
+### Vasos
 ( Horas)
 
-Jarrón
+### Jarrón
 ( Horas)
 
-Platos
+### Platos
 ( Horas)
 
-Armarios
+### Armarios
 ( Horas)
 
-Espejo
+### Espejo
 ( Horas)
 
-Lavabo
+### Lavabo
 ( Horas)
 
-Horno
+### Horno
 ( Horas)
