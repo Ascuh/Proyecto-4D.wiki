@@ -62,7 +62,7 @@
 ## SIMÓN
 
 ### Arma
-(2 Horas)
+(85% hecha)
 
 ### Baño al aire libre
 (Hecho)
@@ -74,28 +74,28 @@
 (3 Horas)
 
 ### Árboles (3 pinos y 2 árboles de otros tipos)
-(En progreso / 3 horas para lo que queda)
+(2 árboles de 3 hechos / 3 horas para lo que queda)
 
 ### Rocas (3)
 (Hecho)
 
 ### Fogata
-(3 Horas)
+(Hecho)
 
 ### Flecha / Cartel
-(1 Hora)
+(Hecho)
 
 ### Casita del Guía
 (3 Horas)
 
 ### Lámpara
-(1 Hora)
+(90% hecha)
 
 ### Auto
 (5 Horas)
 
 ### Arbusto
-(1 Horas)
+(1 Hora)
 
 ### Casa grande
 (3 Horas)
