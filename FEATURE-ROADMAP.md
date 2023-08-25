@@ -62,7 +62,7 @@
 ## SIMÓN
 
 ### Arma
-(85% hecha)
+(100%)
 
 ### Baño al aire libre
 (Hecho)
@@ -74,7 +74,7 @@
 (3 Horas)
 
 ### Árboles (3 pinos y 2 árboles de otros tipos)
-(2 árboles de 3 hechos / 3 horas para lo que queda)
+(90% / Falta hacer las variedades / 1 hora)
 
 ### Rocas (3)
 (Hecho)
@@ -86,7 +86,7 @@
 (Hecho)
 
 ### Casita del Guía
-(3 Horas)
+(90% / 1 hora para lo que queda)
 
 ### Lámpara
 (90% hecha)
